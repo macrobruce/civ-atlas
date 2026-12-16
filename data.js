@@ -595,7 +595,7 @@ window.FILMS = [
         "image": "assets/06/shot-10.webp"
       }
     ],
-    "video": null,
+    "video": "7riGrLrW-y0",
     "era": "西元前 27 年～西元 5 世紀",
     "eraDetail": "參考羅馬帝國時期的道路、橋樑與引水道。"
   },
@@ -695,7 +695,7 @@ window.FILMS = [
         "image": "assets/07/shot-10.webp"
       }
     ],
-    "video": null,
+    "video": "xZ13sEB32t0",
     "era": "西元前 3200～前 2000 年",
     "eraDetail": "參考兩河流域早期城市與泥板書寫的發展。"
   },
@@ -795,7 +795,7 @@ window.FILMS = [
         "image": "assets/08/shot-10.webp"
       }
     ],
-    "video": null,
+    "video": "3MdWHNEHZ4c",
     "era": "西元 5～6 世紀",
     "eraDetail": "參考印度阿旃陀石窟後期的壁畫藝術。"
   },
@@ -995,7 +995,7 @@ window.FILMS = [
         "image": "assets/10/shot-10.webp"
       }
     ],
-    "video": null,
+    "video": "WeGZS8MJtJ0",
     "era": "西元 1603～1868 年",
     "eraDetail": "參考日本江戶時代的生活與浮世繪。"
   }
