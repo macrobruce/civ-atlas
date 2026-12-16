@@ -95,7 +95,9 @@ window.FILMS = [
         "image": "assets/01/shot-10.webp"
       }
     ],
-    "video": "MLscRQJMHUw"
+    "video": "MLscRQJMHUw",
+    "era": "西元 4～14 世紀",
+    "eraDetail": "敦煌壁畫歷經多個朝代；故事中的修復師為現代人物。"
   },
   {
     "id": "02",
@@ -193,7 +195,9 @@ window.FILMS = [
         "image": "assets/02/shot-10.webp"
       }
     ],
-    "video": "wBUiI9Fzj9Q"
+    "video": "wBUiI9Fzj9Q",
+    "era": "西元 15～16 世紀",
+    "eraDetail": "靈感來自佛羅倫斯文藝復興時期的藝術與城市。"
   },
   {
     "id": "03",
@@ -291,7 +295,9 @@ window.FILMS = [
         "image": "assets/03/shot-10.webp"
       }
     ],
-    "video": "BaFcl-oEx2Q"
+    "video": "BaFcl-oEx2Q",
+    "era": "西元 19 世紀",
+    "eraDetail": "靈感來自英國工業革命時期的蒸汽機械與鐵道。"
   },
   {
     "id": "04",
@@ -389,7 +395,9 @@ window.FILMS = [
         "image": "assets/04/shot-10.webp"
       }
     ],
-    "video": "305oodtJp70"
+    "video": "305oodtJp70",
+    "era": "西元前 3100～前 30 年",
+    "eraDetail": "參考古埃及的漫長歷史，場景不限定單一王朝。"
   },
   {
     "id": "05",
@@ -487,7 +495,9 @@ window.FILMS = [
         "image": "assets/05/shot-10.webp"
       }
     ],
-    "video": "ZIscZuA106g"
+    "video": "ZIscZuA106g",
+    "era": "西元前 5～前 4 世紀",
+    "eraDetail": "參考古希臘古典時期的雅典與思想文化。"
   },
   {
     "id": "06",
@@ -585,7 +595,9 @@ window.FILMS = [
         "image": "assets/06/shot-10.webp"
       }
     ],
-    "video": null
+    "video": null,
+    "era": "西元前 27 年～西元 5 世紀",
+    "eraDetail": "參考羅馬帝國時期的道路、橋樑與引水道。"
   },
   {
     "id": "07",
@@ -683,7 +695,9 @@ window.FILMS = [
         "image": "assets/07/shot-10.webp"
       }
     ],
-    "video": null
+    "video": null,
+    "era": "西元前 3200～前 2000 年",
+    "eraDetail": "參考兩河流域早期城市與泥板書寫的發展。"
   },
   {
     "id": "08",
@@ -781,7 +795,9 @@ window.FILMS = [
         "image": "assets/08/shot-10.webp"
       }
     ],
-    "video": null
+    "video": null,
+    "era": "西元 5～6 世紀",
+    "eraDetail": "參考印度阿旃陀石窟後期的壁畫藝術。"
   },
   {
     "id": "09",
@@ -879,7 +895,9 @@ window.FILMS = [
         "image": "assets/09/shot-10.webp"
       }
     ],
-    "video": null
+    "video": null,
+    "era": "西元 250～900 年",
+    "eraDetail": "參考瑪雅古典時期的城市、石雕與觀星文化。"
   },
   {
     "id": "10",
@@ -977,6 +995,8 @@ window.FILMS = [
         "image": "assets/10/shot-10.webp"
       }
     ],
-    "video": null
+    "video": null,
+    "era": "西元 1603～1868 年",
+    "eraDetail": "參考日本江戶時代的生活與浮世繪。"
   }
 ];
